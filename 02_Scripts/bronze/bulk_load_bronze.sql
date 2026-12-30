@@ -1,3 +1,6 @@
+CREATE OR ALTER PROCEDURE bronze.load_bronze AS
+BEGIN
+
 TRUNCATE TABLE bronze.crm_cust_info;
 
 
@@ -70,3 +73,4 @@ FIRSTROW = 2,
 FIELDTERMINATOR = ',',
 TABLOCK
 );
+END
