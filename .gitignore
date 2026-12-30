@@ -1,0 +1,7 @@
+# Local datasets
+01_Datasets/
+
+# SQL Server database files
+*.mdf
+*.ldf
+*.bak
